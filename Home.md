@@ -24,15 +24,15 @@ Backend Developer (Hugo Argueta) : Focus on the development of the recommendatio
 
 ## Technology
 * AWS Elastic Beanstalk
-** Application will be hosted on AWS and deployed with Elastic Beanstalk.
+  * Application will be hosted on AWS and deployed with Elastic Beanstalk.
 * AWS Elastic Compute Cloud
-** Application will be implemented in Java and ran within the AWS Cloud on an EC2 instance.
+  * Application will be implemented in Java and ran within the AWS Cloud on an EC2 instance.
 * Database
-** On search, movies will be retrieved with the Open Movie Database API (OMDb API).
-** Will use AWS DynamoDb (Titan Graph Database) to map users’ similar likes.
-** Will use AWS DynamoDb to keep track of users created and their encrypted passwords.
+  * On search, movies will be retrieved with the Open Movie Database API (OMDb API).
+  * Will use AWS DynamoDb (Titan Graph Database) to map users’ similar likes.
+  * Will use AWS DynamoDb to keep track of users created and their encrypted passwords.
 * Mobile Client
-** Will use Android Studio to develop the front end of the Android application.
+  * Will use Android Studio to develop the front end of the Android application.
 
 ## Midpoint Goals (27 OCT)
 * Complete use case stories
