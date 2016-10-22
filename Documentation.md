@@ -1,4 +1,5 @@
 #Use Cases
+
 ## Actor: User
 * [Login (UC-0)](https://docs.google.com/a/csumb.edu/document/d/1TY97M2TnZrbgFv5rKjnBU7-hJ_EssvV-YcolMWglFeE/edit?usp=sharing): Keep track of movies they like and receive recommendations
 * [Search (UC-1)](https://docs.google.com/a/csumb.edu/document/d/13f82lTfVp2cGnItWFFa8nL8m9AjlWPlO--y9JbtTjig/edit?usp=sharing): Find movies they like to personalize recommendations
@@ -9,5 +10,5 @@
 * [Direct Rec (UC-6)](): Directly recommend a movie to a friend  
 
 ## Actor: Administrator
-* Delete User (UC-7)
-* Delete Movie (UC-8)
+* [Delete User (UC-7)](): Delete unwanted account from system database
+* [Delete Movie (UC-8)](): Delete orphan movie nodes from system database
