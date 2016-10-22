@@ -6,7 +6,8 @@
 * [Unlike (UC-3)](): Remove this movie from how recommendations are decided
 * [Follow (UC-4)](https://docs.google.com/a/csumb.edu/document/d/1j4asJY-kDrPEN24VZY7rVEuIbDuBjtgkQS6KKG3SRBI/edit?usp=sharing): Add other users to set of friends to adjust recommendations
 * [Unfollow (UC-5)](): Remove other users from set of friends to readjust recommendations
-* [Direct Rec (UC-6)](): Directly recommend a movie to a friend
+* [Direct Rec (UC-6)](): Directly recommend a movie to a friend  
+
 ## Actor: Administrator
 * Delete User (UC-7)
 * Delete Movie (UC-8)
