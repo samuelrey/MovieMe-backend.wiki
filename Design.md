@@ -12,3 +12,6 @@
 ## Actor: Administrator
 * Delete User (UC-7): Delete unwanted account from system database
 * Delete Movie (UC-8): Delete orphan movie nodes from system database
+
+# Acceptance Tests
+
