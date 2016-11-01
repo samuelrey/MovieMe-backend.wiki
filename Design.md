@@ -30,10 +30,10 @@
 # UML Diagrams
 
 ## Class Diagrams
-* [Data access object](https://drive.google.com/open?id=0Bzz24imkFp1MZ3NWVDE3em5Gc0E)
-* [Models](https://drive.google.com/open?id=0Bzz24imkFp1MMnZjTFhYWlQ4MzQ)
+* [Data access object](https://drive.google.com/file/d/0Bzz24imkFp1MdlNYYkJEZ0hmNFk/view?usp=sharing)
+* [Models](https://drive.google.com/file/d/0Bzz24imkFp1MMnZjTFhYWlQ4MzQ/view?usp=sharing)
 
 ## Sequence Diagrams
-* [User likes movie](https://drive.google.com/open?id=0Bzz24imkFp1MZ3NWVDE3em5Gc0E)
-* [User recommends movie](https://drive.google.com/open?id=0Bzz24imkFp1MOTFQRjZteVJhdVU)
-* [User login](https://drive.google.com/open?id=0Bzz24imkFp1MUTBVZE5xLXM2c1U)
+* [User likes movie](https://drive.google.com/file/d/0Bzz24imkFp1MZ3NWVDE3em5Gc0E/view?usp=sharing)
+* [User recommends movie](https://drive.google.com/file/d/0Bzz24imkFp1MOTFQRjZteVJhdVU/view?usp=sharing)
+* [User login](https://drive.google.com/file/d/0Bzz24imkFp1MUTBVZE5xLXM2c1U/view?usp=sharing)
