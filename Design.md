@@ -17,4 +17,11 @@
 
 # UML Diagrams
 
-![Data access object](https://drive.google.com/open?id=0Bzz24imkFp1MZ3NWVDE3em5Gc0E)
+## Class Diagrams
+* [Data access object](https://drive.google.com/open?id=0Bzz24imkFp1MZ3NWVDE3em5Gc0E)
+* [Models](https://drive.google.com/open?id=0Bzz24imkFp1MMnZjTFhYWlQ4MzQ)
+
+## Sequence Diagrams
+* [User likes movie](https://drive.google.com/open?id=0Bzz24imkFp1MZ3NWVDE3em5Gc0E)
+* [User recommends movie](https://drive.google.com/open?id=0Bzz24imkFp1MOTFQRjZteVJhdVU)
+* [User login](https://drive.google.com/open?id=0Bzz24imkFp1MUTBVZE5xLXM2c1U)
