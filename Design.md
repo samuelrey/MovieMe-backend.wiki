@@ -30,6 +30,7 @@
 # UML Diagrams
 
 ## Class Diagrams
+* [Database](https://drive.google.com/file/d/0Bzz24imkFp1MNnhGTHlCY2JGcWJZU0RQaTY5WktreEttd2t3/view?usp=sharing)
 * [Data access object](https://drive.google.com/file/d/0Bzz24imkFp1MdlNYYkJEZ0hmNFk/view?usp=sharing)
 * [Models](https://drive.google.com/file/d/0Bzz24imkFp1MMnZjTFhYWlQ4MzQ/view?usp=sharing)
 
