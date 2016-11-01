@@ -17,6 +17,15 @@
 
 # UML Diagrams
 
+## Account Creation
+* Given that I am on the login page and don't already have an account, when I create my account using my Google credentials I should be directed to the home page where there will be a list of popular movies and be prompted to like them to start getting movies recommended to me. 
+
+## Search Movie
+* Given that I am on the search page, when I enter Harry Potter in the search bar I should have all the Harry Potter movies returned to me.
+
+## Like Movie
+* Given that I am on a movie page, when I hit the like button the like button should change to unlike and I should get more movies like it recommended to me.
+
 ## Class Diagrams
 * [Data access object](https://drive.google.com/open?id=0Bzz24imkFp1MZ3NWVDE3em5Gc0E)
 * [Models](https://drive.google.com/open?id=0Bzz24imkFp1MMnZjTFhYWlQ4MzQ)
