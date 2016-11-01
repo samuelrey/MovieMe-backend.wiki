@@ -24,6 +24,9 @@
 ## Like Movie
 * Given that I am on a movie page, when I hit the like button the like button should change to unlike and I should get more movies like it recommended to me.
 
+## Viewing Movie Details
+* Given that I am on the home page, when I select a movie from my recommendations list I should be redirected to it's movie page and be able to see all of its details including the movie poster, title, rating, release date, actors, director, and summary. 
+
 # UML Diagrams
 
 ## Class Diagrams
