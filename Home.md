@@ -3,3 +3,5 @@ MovieMe is a user-based movie recommendation engine for Android (iOS support com
 
 ## How MovieMe Works
 MovieMe utilizes Neo4j - a graph database - which treats data as a node with relationships to other nodes rather than as records in a table. All of the movie data comes from the Open Movie Database (OMDb). MovieMe also gives users the option to login using their Google account.
+
+[Presentation](https://docs.google.com/presentation/d/1yf84ZwjNlINp3u2uzADxts-NgUz4QIpm3OcHCIk9_oA/edit?usp=sharing)
