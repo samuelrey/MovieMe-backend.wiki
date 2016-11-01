@@ -38,3 +38,7 @@
 * [User likes movie](https://drive.google.com/file/d/0Bzz24imkFp1MZ3NWVDE3em5Gc0E/view?usp=sharing)
 * [User recommends movie](https://drive.google.com/file/d/0Bzz24imkFp1MOTFQRjZteVJhdVU/view?usp=sharing)
 * [User login](https://drive.google.com/file/d/0Bzz24imkFp1MUTBVZE5xLXM2c1U/view?usp=sharing)
+
+### Mock Ups
+![Login Screen](https://drive.google.com/a/csumb.edu/file/d/0BwhzSHQNTD3GSHBCM1hhYjctN1E/view?usp=sharing)
+* Login Screen
