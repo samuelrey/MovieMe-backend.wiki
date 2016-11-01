@@ -40,4 +40,4 @@
 * [User login](https://drive.google.com/file/d/0Bzz24imkFp1MUTBVZE5xLXM2c1U/view?usp=sharing)
 
 ### Mock Ups
-<iframe src="https://mockingbot.com/app/0UQCm0GEF4eOJnEGNcPs2HMuLJk809p/embed" width="488" height="900" allowTransparency="true" frameborder="0"></iframe>
+* [Mockingbot](https://mockingbot.com/app/0UQCm0GEF4eOJnEGNcPs2HMuLJk809p)
