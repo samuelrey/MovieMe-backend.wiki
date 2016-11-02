@@ -21,8 +21,8 @@
 * Revisit Pivotal Tracker to define goals for next Sprint.
 * Create [Slack](https://movie-me.slack.com/) channel to allow for better communication among group members.
 
-## Code Reviews
-### http://csumbse.net/D75
-### http://csumbse.net/D80
-### http://csumbse.net/D109
-### http://csumbse.net/D111
+### Code Reviews
+#### http://csumbse.net/D75
+#### http://csumbse.net/D80
+#### http://csumbse.net/D109
+#### http://csumbse.net/D111
