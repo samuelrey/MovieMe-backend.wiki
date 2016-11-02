@@ -22,8 +22,8 @@
 * Create [Slack](https://movie-me.slack.com/) channel to allow for better communication among group members.
 
 
-### Code Reviews
-#### [Code Review 1](http://csumbse.net/D75)
-#### [Code Review 2](http://csumbse.net/D80)
-#### [Code Review 3](http://csumbse.net/D109)
-#### [Code Review 4](http://csumbse.net/D111)
+## Code Reviews
+### [Code Review 1](http://csumbse.net/D75)
+### [Code Review 2](http://csumbse.net/D80)
+### [Code Review 3](http://csumbse.net/D109)
+### [Code Review 4](http://csumbse.net/D111)
