@@ -1,5 +1,5 @@
 #Goals
-* Complete use case stories
+###Complete use case stories
 * Complete Android mockup
 * Design database schema
 * Design and implement recommendation API
