@@ -1,10 +1,10 @@
 #Goals
-###Complete use case stories
-###Complete Android mockup
-###Design database schema
-###Design and implement recommendation API
-###Define unit tests
-###Implement backend logic
-###Implement database
-###Implement Android application
-###Define integration tests
+###Complete use case stories (100%)
+###Complete Android mockup (100%)
+###Design database schema (100%)
+###Design and implement recommendation API (100%)
+###Define unit tests (100%)
+###Implement backend logic (-%)
+###Implement database (-%)
+###Implement Android application (-%)
+###Define integration tests (-%)
