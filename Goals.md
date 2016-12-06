@@ -26,6 +26,8 @@
 * All logic required for API calls was implemented. 
 * In addition to all requirements, we implemented backend logic for friending.
 
+#Overall Percentage: 98%
+
 ###Implement database (100%)
 * Populated database with movie data.
 * Built Java repositories to access the database.
@@ -41,4 +43,4 @@
 ###Define integration tests (100%) 
 * Wrote integration tests for the repository layer which mocked the database.
 
-##Overall Percentage: 98%
+
