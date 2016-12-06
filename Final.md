@@ -12,9 +12,8 @@
 * Decide on what database platform to use
 * Identify nodes and relationships
 * Set up mock database, Spring application, and EC2 for database to live in
-
 ###Design and implement recommendation API (100%)
-* Did it
+* Available API calls: Search for a movie or user, view movie info, view user profile, like a movie, and get recommendations 
 ###Define unit tests (-%)
 *
 ###Implement backend logic (-%)
