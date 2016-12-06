@@ -1,3 +1,5 @@
+#Overall Percentage: 98%
+
 ###Complete use case stories (100%)
 * Identified user stories, requirements, and actors. 
 * Translated requirements to use cases.
@@ -25,8 +27,6 @@
 ###Implement backend logic (120%)
 * All logic required for API calls was implemented. 
 * In addition to all requirements, we implemented backend logic for friending.
-
-#Overall Percentage: 98%
 
 ###Implement database (100%)
 * Populated database with movie data.
