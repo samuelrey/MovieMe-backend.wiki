@@ -1,4 +1,4 @@
-#Overall Percentage: 96%
+#Overall Percentage: 89.4%
 
 ###Complete use case stories (100%)
 * Identified user stories, requirements, and actors. 
