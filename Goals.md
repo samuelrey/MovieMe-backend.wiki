@@ -36,6 +36,9 @@
 * User can view their recommendations upon signing in (on the home screen).
 * User can like and unlike a movie.
 * Sign in is not complete.
+* UI is not very user friendly or appealing.
 
 ###Define integration tests (100%) 
 * Wrote integration tests for the repository layer which mocked the database.
+
+##Overall Percentage: 98%
