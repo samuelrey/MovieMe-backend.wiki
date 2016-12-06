@@ -1,4 +1,3 @@
-#Goals
 ###Complete use case stories (100%)
 * Identified user stories, requirements, and actors. 
 * Translated requirements to use cases.
