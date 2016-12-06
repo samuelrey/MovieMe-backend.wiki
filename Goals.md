@@ -1,4 +1,4 @@
-#Overall Percentage: 98%
+#Overall Percentage: 96%
 
 ###Complete use case stories (100%)
 * Identified user stories, requirements, and actors. 
@@ -24,7 +24,7 @@
 * Identify expected behavior for functions/api/ui.
 * Identify edge cases.
 
-###Implement backend logic (120%)
+###Implement backend logic (100%)
 * All logic required for API calls was implemented. 
 * In addition to all requirements, we implemented backend logic for friending.
 
