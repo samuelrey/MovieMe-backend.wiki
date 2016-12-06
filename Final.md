@@ -4,11 +4,15 @@
 * Translated requirements to use cases.
 * Wrote use case stories 
 * Defined basic and alternative flows for use cases
-
 ###Complete Android mockup (100%)
-* Did it
+* Complete Android application mockup
+* Define hierarchy of pages 
+* Standardize layout for each page (consistency)
 ###Design database schema (100%)
-* Did it
+* Decide on what database platform to use
+* Identify nodes and relationships
+* Set up mock database, Spring application, and EC2 for database to live in
+
 ###Design and implement recommendation API (100%)
 * Did it
 ###Define unit tests (-%)
