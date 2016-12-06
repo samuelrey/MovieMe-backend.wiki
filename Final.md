@@ -16,11 +16,20 @@
 * Set up mock database, Spring application, and EC2 for database to live in
 
 ###Design and implement recommendation API (100%)
-* Available API calls: Search for a movie or user, view movie info, view user profile, like a movie, and get recommendations.
+* Available API calls:
+** Sign in
+** Search for a movie or user
+** View movie info
+** View user profile
+** Like a movie
+** Get recommendations.
  
-###Define unit tests (-%)
+###Define unit tests (100%)
+* Identify expected behavior for functions/api/ui
+* Identify edge cases
 
-###Implement backend logic (-%)
+###Implement backend logic (100%)
+* Searching an
 
 ###Implement database (-%)
 
