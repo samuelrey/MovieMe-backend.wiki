@@ -1,11 +1,11 @@
 #Use Cases
 
 ### Actor: User
-* [Login (UC-0)](https://docs.google.com/a/csumb.edu/document/d/1TY97M2TnZrbgFv5rKjnBU7-hJ_EssvV-YcolMWglFeE/edit?usp=sharing): Keep track of movies they like and receive recommendations
-* [Search (UC-1)](https://docs.google.com/a/csumb.edu/document/d/13f82lTfVp2cGnItWFFa8nL8m9AjlWPlO--y9JbtTjig/edit?usp=sharing): Find movies they like to personalize recommendations
-* [Like (UC-2)](https://docs.google.com/a/csumb.edu/document/d/1drqhnBPvP80AeCDvUziWCOrUBHxRhMKvpBIPyrDxl1o/edit?usp=sharing): Consider this movie for how recommendations are decided
+* Login (UC-0): Keep track of movies they like and receive recommendations
+* Search (UC-1): Find movies they like to personalize recommendations
+* Like (UC-2): Consider this movie for how recommendations are decided
 * Unlike (UC-3): Remove this movie from how recommendations are decided
-* [Follow (UC-4)](https://docs.google.com/a/csumb.edu/document/d/1j4asJY-kDrPEN24VZY7rVEuIbDuBjtgkQS6KKG3SRBI/edit?usp=sharing): Add other users to set of friends to adjust recommendations
+* Follow (UC-4): Add other users to set of friends to adjust recommendations
 * Unfollow (UC-5): Remove other users from set of friends to readjust recommendations
 * Direct Rec (UC-6): Directly recommend a movie to a friend  
 
